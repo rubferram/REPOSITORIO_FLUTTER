@@ -33,3 +33,7 @@ Sin problemas.
 ## Lección 9
 
 Hay bastantes pasos y puede ser que haya cometido un error, pero creo que debería estar todo bien.
+
+## Lección 10
+
+Sin problemas.
