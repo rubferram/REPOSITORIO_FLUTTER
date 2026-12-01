@@ -17,3 +17,7 @@ Sin problemas.
 ## Lección 5
 
 Sin problemas.
+
+## Lección 6
+
+Más complicada que las anteriores. Hay que saber dónde copiar los fragmentos de código.
