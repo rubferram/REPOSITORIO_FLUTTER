@@ -29,3 +29,7 @@ Sin problemas.
 ## Lección 8
 
 Sin problemas.
+
+## Lección 9
+
+Hay bastantes pasos y puede ser que haya cometido un error, pero creo que debería estar todo bien.
