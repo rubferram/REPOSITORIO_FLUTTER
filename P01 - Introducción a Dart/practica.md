@@ -45,3 +45,7 @@ Sin problemas.
 ## Lección 12
 
 Sin problemas.
+
+## Lección 13
+
+Sin problemas. Todos los comandos funcionan correctamente.

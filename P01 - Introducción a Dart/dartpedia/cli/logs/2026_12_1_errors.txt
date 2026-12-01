@@ -1,0 +1,1 @@
+[2026-12-01 13:23:51.598449 - errors] WARNING: ArgumentException: Please include a search term 
