@@ -9,3 +9,7 @@ Sin problemas.
 ## Lección 3
 
 El método searchWikipedia() devuelve un archivo JSON plano.
+
+## Lección 4
+
+Sin problemas.
