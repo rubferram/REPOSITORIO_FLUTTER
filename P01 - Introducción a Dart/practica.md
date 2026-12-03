@@ -1,12 +1,18 @@
 ## Lección 1
 
+La lección 1 trata de verificar la instalación previa del SDK de Dart, crear y ejecutar un proyecto inicial, y modificar una parte del código para que imprima por consola algo distinto a lo que había inicialmente. 
+
 Sin problemas.
 
 ## Lección 2
 
+La lección 2 trata de crear unos comandos personalizados para la aplicación y ejecutarlos mediante argumentos. Hace uso de variables, listas, null safety, y métodos I/O para que el programa recopile información de lo que el usuario escribe.
+
 Sin problemas.
 
 ## Lección 3
+
+La lección 3 trata de programación asíncrona en Dart mediante el uso de Future, async, y await. También explica como utilizar paquetes externos y hacer peticiones a una API, en este caso la de Wikipedia.
 
 El método searchWikipedia() devuelve un archivo JSON plano.
 
