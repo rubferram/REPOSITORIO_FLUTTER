@@ -18,9 +18,13 @@ El método searchWikipedia() devuelve un archivo JSON plano.
 
 ## Lección 4
 
+La lección 4 trata de pasar el contenido de la lección 2 a un package de Dart que pueda reutilizarse posteriormente. Explica el uso de export para hacer que los métodos de una clase puedan usarse en otra, y como añadir dependencias dentro del archivo pubspec.yaml.
+
 Sin problemas.
 
 ## Lección 5
+
+La lección 5 habla del concepto de Programación Orientada a Objetos dentro de Dart. Explica como definir clases con sus constructores internos mediante la declaración e inicialización de variables, y sus getters. También explica el uso de enums en Dart. 
 
 Sin problemas.
 
